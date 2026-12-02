@@ -1,5 +1,48 @@
 document.documentElement.classList.add("js");
 
+const themeButton = document.querySelector(".theme-toggle");
+const themeIcon = document.querySelector(".theme-icon");
+const themeLabel = document.querySelector(".theme-label");
+const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+const applyTheme = (theme, save = false) => {
+  const isDark = theme === "dark";
+  document.documentElement.dataset.theme = isDark ? "dark" : "light";
+
+  if (themeButton) {
+    themeButton.setAttribute("aria-pressed", String(isDark));
+    themeButton.setAttribute("aria-label", isDark ? "Activar modo claro" : "Activar modo oscuro");
+  }
+  if (themeIcon) themeIcon.textContent = isDark ? "☀" : "☾";
+  if (themeLabel) themeLabel.textContent = isDark ? "Claro" : "Oscuro";
+  if (themeColorMeta) themeColorMeta.setAttribute("content", isDark ? "#0e1118" : "#f7f8fa");
+
+  if (save) {
+    try {
+      localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+    } catch (error) {
+      // El tema sigue funcionando aunque el navegador bloquee el almacenamiento.
+    }
+  }
+};
+
+let savedTheme = null;
+try {
+  savedTheme = localStorage.getItem("portfolio-theme");
+} catch (error) {
+  savedTheme = null;
+}
+
+const preferredTheme = savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+applyTheme(preferredTheme);
+
+if (themeButton) {
+  themeButton.addEventListener("click", () => {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme, true);
+  });
+}
+
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -17,10 +60,7 @@ if (menuButton && navLinks) {
     navLinks.classList.toggle("is-open", !isOpen);
   });
 
-  navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMenu);
-  });
-
+  navLinks.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeMenu();
   });
