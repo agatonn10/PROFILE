@@ -215,3 +215,39 @@ html[data-theme="dark"] ::selection{background:#294b82;color:#fff}
   .theme-toggle{width:38px;min-width:38px;padding:0;border-radius:50%}
   .theme-label{display:none}
 }
+
+
+/* Vista previa de LUXTIME adaptada al tema oscuro */
+html[data-theme="dark"] .browser-card{
+  background:#111925;
+  border-color:#52617a;
+  box-shadow:0 28px 70px #0006;
+}
+html[data-theme="dark"] .browser-top{
+  border-bottom-color:#293548;
+}
+html[data-theme="dark"] .browser-top>span{
+  background:#65748a;
+}
+html[data-theme="dark"] .browser-top small{
+  color:#9eabc0;
+}
+html[data-theme="dark"] .browser-content>b{
+  color:#edf1f8;
+}
+html[data-theme="dark"] .browser-content>b span{
+  color:#78a6ff;
+}
+html[data-theme="dark"] .browser-content strong{
+  color:#f3f6fc;
+}
+html[data-theme="dark"] .browser-content i{
+  background:#547bb8;
+}
+html[data-theme="dark"] .browser-content i+i{
+  background:#3b567d;
+}
+html[data-theme="dark"] .browser-content em{
+  background:#e8eef8;
+  color:#111925;
+}
