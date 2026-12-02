@@ -1,15 +1,21 @@
 # David Agatón — Portafolio personal
 
-Portafolio de Juan David Gutiérrez Agatón, perfil junior en formación en áreas digitales y de soporte.
+Portafolio de Juan David Gutiérrez Agatón, perfil creativo junior en formación, con interés en diseño gráfico, creación de contenido digital y desarrollo web básico.
 
-## Áreas de interés
-- Atención al cliente y soporte.
-- Asistencia digital y tareas de oficina.
-- Diseño gráfico y contenido para redes.
-- Desarrollo web básico y apoyo en marketing digital.
+## Enfoque
+- Diseño gráfico y comunicación visual.
+- Creación de contenido digital.
+- Desarrollo web básico como habilidad complementaria.
+- Aprendizaje práctico mediante proyectos personales.
 
-## Herramientas en aprendizaje
-Canva, Adobe Photoshop, HTML, CSS, JavaScript, Microsoft Word y Excel. Los niveles de dominio se describen en el sitio y se actualizarán con la práctica.
+## Herramientas
+- Canva — nivel básico.
+- Adobe Photoshop — nivel básico / en práctica.
+- HTML y CSS — nivel básico.
+- JavaScript — en aprendizaje.
+- Microsoft Word y Excel — nivel básico.
+
+Los niveles describen el estado actual de aprendizaje y se actualizarán a medida que se desarrollen nuevas competencias demostrables.
 
 ## Tecnologías del sitio
 - HTML
@@ -17,11 +23,12 @@ Canva, Adobe Photoshop, HTML, CSS, JavaScript, Microsoft Word y Excel. Los nivel
 - JavaScript
 
 ## Ejecutar localmente
-Abre `index.html` en tu navegador o utiliza Live Server desde Visual Studio Code.
+Abre `index.html` en el navegador o utiliza Live Server desde Visual Studio Code.
 
-## Estado
-Proyecto personal en evolución. Los trabajos conceptuales se publicarán una vez estén terminados y se identificarán como tales.
+## Estado del portafolio
+Proyecto personal en evolución. Los trabajos conceptuales que aparecen como próximos casos están identificados como “En desarrollo” y no se presentan como proyectos terminados.
 
 ## Autor
 Juan David Gutiérrez Agatón  
-GitHub: [@agatonn10](https://github.com/agatonn10)
+GitHub: [@agatonn10](https://github.com/agatonn10)  
+LinkedIn: [David Agatón](https://www.linkedin.com/in/juan-david-guti%C3%A9rrez-agaton-9544b2361/)
