@@ -251,3 +251,43 @@ html[data-theme="dark"] .browser-content em{
   background:#e8eef8;
   color:#111925;
 }
+
+
+/* Rediseño de contacto: correo principal y canales secundarios */
+.contact-inner{max-width:900px;text-align:center}
+.contact-heading{max-width:700px;margin:0 auto}
+.contact-heading .eyebrow{margin-bottom:25px}
+.contact-inner h2{font-size:clamp(48px,7vw,82px);line-height:1.02}
+.contact-inner h2 span{color:#78a6ff}
+.contact-copy{max-width:470px;margin:25px auto 0;font-size:14px;line-height:1.8;color:#c0c7d3}
+.contact-detail{max-width:520px;margin:10px auto 0;color:#929cab;font-size:11px;line-height:1.8}
+.contact-email{max-width:760px;min-height:112px;margin:42px auto 0;padding:22px 26px;display:flex;align-items:center;gap:18px;text-align:left;border:1px solid #ffffff30;border-radius:17px;background:linear-gradient(110deg,#ffffff12,#ffffff08);transition:transform .22s,border-color .22s,background .22s}
+.contact-email:hover{transform:translateY(-3px);border-color:#78a6ff88;background:#ffffff14}
+.contact-email-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:#78a6ff1c;color:#9bbcff;font-size:22px}
+.contact-email-text{min-width:0;display:flex;flex:1;flex-direction:column;gap:6px}
+.contact-email-text small{color:#9aa6b8;font-size:8px;font-weight:700;letter-spacing:.16em}
+.contact-email-text strong{color:#f4f6fb;font-size:clamp(13px,2vw,17px);font-weight:600;overflow-wrap:anywhere}
+.contact-email-text em{color:#9bbcff;font-size:10px;font-style:normal}
+.contact-email-arrow{color:#9bbcff;font-size:22px}
+.contact-grid{max-width:760px;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.contact-card{min-height:76px;padding:13px 14px;gap:10px}
+.contact-card .contact-symbol{width:31px;height:31px;flex:0 0 31px;font-size:11px}
+.contact-card strong{font-size:10px}
+.contact-card small{font-size:9px}
+.contact-signoff{margin:44px 0 0;color:#778397;font-size:8px;font-weight:650;letter-spacing:.16em}
+.contact-signoff span{padding:0 7px;color:#78a6ff}
+html[data-theme="dark"] .contact-section{background:#090c12}
+@media(max-width:650px){
+  .contact-section{padding:85px 0 90px}
+  .contact-inner h2{font-size:clamp(44px,10vw,64px)}
+  .contact-email{min-height:100px;margin-top:32px;padding:18px;gap:13px}
+  .contact-email-icon{width:42px;height:42px;flex-basis:42px}
+  .contact-grid{grid-template-columns:1fr;max-width:520px}
+  .contact-card{min-height:70px;padding:14px 16px}
+  .contact-signoff{margin-top:35px;font-size:7px}
+}
+@media(max-width:380px){
+  .contact-email{padding:15px 12px;gap:10px}
+  .contact-email-icon{width:36px;height:36px;flex-basis:36px;border-radius:11px}
+  .contact-email-text strong{font-size:12px}
+}
