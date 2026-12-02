@@ -199,3 +199,13 @@ a{color:inherit;text-decoration:none}
   .contact-card{min-height:86px}
   .footer-links{width:100%;order:4}
 }
+
+/* Retrato personal en la sección Sobre mí */
+.intro-grid{grid-template-columns:.55fr .55fr 1.4fr;gap:6%}
+.profile-photo-wrap{display:flex;justify-content:center;align-items:flex-start;padding-top:8px}
+.profile-photo{display:block;width:clamp(150px,17vw,220px);aspect-ratio:1;object-fit:cover;object-position:center 44%;border-radius:50%;border:6px solid #fff;box-shadow:0 16px 42px #1717241c}
+@media(max-width:800px){
+  .intro-grid{grid-template-columns:1fr;gap:24px}
+  .profile-photo-wrap{justify-content:flex-start;padding:0}
+  .profile-photo{width:clamp(140px,42vw,180px)}
+}
