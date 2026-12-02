@@ -8,6 +8,15 @@
   --muted:#64748b;
   --line:#e5e9f0;
   --accent:#2563eb;
+
+  /* Paleta fija de la vista previa de LuxTime (igual en ambos temas) */
+  --lux-preview-bg:#000;
+  --lux-preview-gold:#c9a96e;
+  --lux-preview-text:#edf1f8;
+  --lux-preview-muted:#9eabc0;
+  --lux-preview-detail:#cccccc;
+  --lux-preview-button-text:#111925;
+
   --max:1120px
 }
 
@@ -416,6 +425,7 @@ a {
 /* ==================================================
    05. PROYECTOS Y VISTA PREVIA DE LUXTIME
    ================================================== */
+/* La tarjeta de LuxTime conserva esta paleta en modo claro y oscuro. */
 .work-section {
   background:#fff
 }
@@ -473,9 +483,9 @@ a {
   width:min(72%,370px);
   height:250px;
   overflow:hidden;
-  border:1px solid #c9a96e;
+  border:1px solid var(--lux-preview-gold);
   border-radius:12px;
-  background:#000;
+  background:var(--lux-preview-bg);
   box-shadow:0 28px 70px #0006;
   transform:perspective(900px) rotateY(-7deg) rotateX(3deg);
   transition:transform .35s
@@ -491,7 +501,7 @@ a {
   align-items:center;
   gap:5px;
   padding:0 12px;
-  border-bottom:1px solid #c9a96e
+  border-bottom:1px solid var(--lux-preview-gold)
 }
 
 .browser-top>span {
@@ -503,7 +513,7 @@ a {
 
 .browser-top small {
   margin:auto;
-  color:#9eabc0;
+  color:var(--lux-preview-muted);
   font-size:8px
 }
 
@@ -514,11 +524,11 @@ a {
 .browser-content>b {
   font-size:13px;
   letter-spacing:-.08em;
-  color:#edf1f8
+  color:var(--lux-preview-text)
 }
 
 .browser-content>b span {
-  color:#c9a96e
+  color:var(--lux-preview-gold)
 }
 
 .browser-content strong {
@@ -536,7 +546,7 @@ a {
   height:4px;
   margin-top:16px;
   border-radius:4px;
-  background:#cccccc
+  background:var(--lux-preview-detail)
 }
 
 .browser-content i+i {
@@ -550,8 +560,8 @@ a {
   margin-top:17px;
   padding:7px 12px;
   border-radius:20px;
-  background:#c9a96e;
-  color:#111925;
+  background:var(--lux-preview-gold);
+  color:var(--lux-preview-button-text);
   font-size:7px;
   font-style:normal
 }
