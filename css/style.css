@@ -2,12 +2,12 @@
    01. BASE, VARIABLES Y REGLAS GENERALES
    ================================================== */
 :root {
-  --bg:#f7f8fa;
+  --bg:#fff;
   --surface:#fff;
   --ink:#171b24;
-  --muted:#64748b;
-  --line:#e5e9f0;
-  --accent:#2563eb;
+  --muted:#3469b4;
+  --line:#f0e5e5;
+  --accent:#0042cf;
 
   /* Paleta fija de la vista previa de LuxTime (igual en ambos temas) */
   --lux-preview-bg:#000;
@@ -72,13 +72,12 @@ a {
   position:sticky;
   top:0;
   z-index:30;
-  background:#f7f8faeF;
-  border-bottom:1px solid #171b240d;
-  backdrop-filter:saturate(180%) blur(20px)
+  background:#f5f5f7cc;
+  backdrop-filter:saturate(180%) blur(10px)
 }
 
 .nav {
-  height:68px;
+  height:45px;
   display:flex;
   align-items:center;
   justify-content:space-between
@@ -114,7 +113,7 @@ a {
   padding:10px 16px;
   border:1px solid #dce2eb;
   border-radius:30px;
-  color:#202024!important
+  color:#4b4b4b!important
 }
 
 .nav-contact span {
