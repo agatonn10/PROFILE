@@ -13,6 +13,16 @@ Presentar mis proyectos, conocimientos actuales y canales de contacto para explo
 - Desarrollo web básico.
 - Apoyo en tareas de productividad y oficina.
 
+## Áreas en las que puedo aportar
+
+Busco oportunidades de nivel inicial en las que pueda apoyar, aprender y desarrollar experiencia. De acuerdo con mis conocimientos actuales, puedo colaborar en:
+
+- **Diseño y contenido digital:** piezas gráficas sencillas en Canva, adaptación de formatos y organización de recursos visuales.
+- **Desarrollo web básico:** estructura de páginas con HTML, estilos con CSS y pequeñas interacciones con JavaScript.
+- **Apoyo digital y de oficina:** formato de documentos en Word, organización básica de datos en Excel y apoyo en tareas de atención al cliente por medios digitales.
+
+Estas áreas describen tareas de apoyo acordes con mi nivel actual; no representan experiencia profesional avanzada ni servicios especializados.
+
 ## Proyecto destacado: LuxTime
 
 [Ver demostración publicada](https://luxtime-0.netlify.app/) · [Ver repositorio](https://github.com/agatonn10/luxtime-web)
